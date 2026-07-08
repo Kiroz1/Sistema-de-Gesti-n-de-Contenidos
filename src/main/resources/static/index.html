@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-white overflow-x-hidden">
+    <div id="cursorGlow"></div>
+    <!-- Scan Line -->
+<div class="scan-line"></div>
+    <!-- Status Bar -->
+<div class="status-bar">
+    <div class="status-track">
+        <span>NEXUS OS 2.0</span>
+        <span>STATUS: <strong>ONLINE</strong></span>
+        <span>CPU: <strong id="cpuValue">72%</strong></span>
+        <span>MEMORY: <strong id="memoryValue">41%</strong></span>
+        <span>LATENCY: <strong id="latencyValue">18ms</strong></span>
+        <span>SECURITY: <strong>ENABLED</strong></span>
+    </div>
+</div>
+    <!-- Fondo global -->
+    <div class="cyber-background">
+        <div class="cyber-gradient"></div>
+        <div class="glow-pink"></div>
+        <div class="glow-cyan"></div>
+        <div class="grid-floor"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="max-w-7xl mx-auto px-4 pt-6">
+        <nav class="cyber-navbar">
+
+            <div class="flex items-center gap-3">
+                <div class="logo-box">
+                    N
+                </div>
+
+                <h1 class="nexus-logo">
+                    NEXUS
+                </h1>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 text-sm tracking-widest">
+                <a href="#" class="text-pink-neon">Inicio</a>
+                <a href="#publicaciones" class="nav-link">Tecnología</a>
+                <a href="#publicaciones" class="nav-link">Innovación</a>
+                <a href="#publicaciones" class="nav-link">Recursos</a>
+            </div>
+
+            <a href="admin.html" class="btn-outline-pink">
+                Dashboard
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <!-- NEXUS OS -->
+<section class="relative max-w-7xl mx-auto px-4 min-h-[82vh] flex items-center">
+
+    <!-- Sol synthwave -->
+    <div class="synth-sun hidden lg:block animate-float">
+        <div class="sun-halo animate-glow"></div>
+
+        <div class="sun-body">
+            <div class="sun-lines">
+                <div></div><div></div><div></div><div></div><div></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center w-full relative z-10">
+
+        <!-- Panel principal -->
+        <div class="cyber-panel fade-up delay-1">
+            <div class="panel-header">
+                <span class="status-dot"></span>
+                <span>SYSTEM ONLINE</span>
+            </div>
+
+            <p class="hero-tag mt-8">
+                // NEXUS OS v1.0
+            </p>
+
+            <h2 class="os-title neon-text">
+                Welcome,
+                <span>Operator.</span>
+            </h2>
+
+            <p class="hero-description">
+                Sistema de exploración digital para inteligencia artificial,
+                ciberseguridad, robótica, cloud computing e innovación avanzada.
+            </p>
+
+            <div class="terminal-box mt-8">
+                <p>&gt; Initializing data stream...</p>
+                <p>&gt; Loading neural interface...</p>
+                <p>&gt; Access granted.</p>
+            </div>
+        </div>
+
+        <!-- HUD lateral -->
+        <div class="space-y-5 fade-up delay-2">
+
+            <div class="hud-panel">
+                <div class="flex items-center justify-between mb-4">
+                    <h3>NETWORK STATUS</h3>
+                    <span class="text-cyan-neon">ONLINE</span>
+                </div>
+
+                <div class="hud-bar">
+                    <span style="width: 92%;"></span>
+                </div>
+
+                <div class="hud-bar">
+                    <span style="width: 76%;"></span>
+                </div>
+
+                <div class="hud-bar">
+                    <span style="width: 88%;"></span>
+                </div>
+            </div>
+
+            <div class="hud-panel">
+                <h3>ACTIVE MODULES</h3>
+
+                <div class="module-grid mt-4">
+                    <span>AI_CORE</span>
+                    <span>CYBER_NET</span>
+                    <span>CLOUD_SYNC</span>
+                    <span>ROBOTICS</span>
+                    <span>QUANTUM</span>
+                    <span>DATA_FEED</span>
+                </div>
+            </div>
+
+            <div class="hud-panel">
+                <h3>QUICK ACCESS</h3>
+
+                <div class="mt-4 flex gap-3">
+                    <a href="#publicaciones" class="btn-neon flex-1">
+                        FEED
+                    </a>
+
+                    <a href="admin.html" class="btn-outline-cyan flex-1">
+                        ADMIN
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- Trending -->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <h2 class="section-title">
+            // TRENDING NOW
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-6">
+
+            <div class="trend-card pink">
+                <div class="text-4xl mb-4">🧠</div>
+                <h3>IA Generativa</h3>
+                <p>El futuro de la creación inteligente.</p>
+            </div>
+
+            <div class="trend-card cyan">
+                <div class="text-4xl mb-4">🤖</div>
+                <h3>Robotics</h3>
+                <p>Máquinas que aprenden y evolucionan.</p>
+            </div>
+
+            <div class="trend-card purple">
+                <div class="text-4xl mb-4">🛡️</div>
+                <h3>Ciberseguridad</h3>
+                <p>Protegiendo el mundo conectado.</p>
+            </div>
+
+            <div class="trend-card pink">
+                <div class="text-4xl mb-4">🚀</div>
+                <h3>Exploración espacial</h3>
+                <p>Más allá de los límites conocidos.</p>
+            </div>
+
+            <div class="trend-card cyan">
+                <div class="text-4xl mb-4">☁️</div>
+                <h3>Cloud Future</h3>
+                <p>Infraestructura sin fronteras.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Publicaciones -->
+    <main id="publicaciones" class="max-w-7xl mx-auto px-4 py-16">
+        <h2 class="section-title">
+            // LATEST ARTICLES
+        </h2>
+
+        <div
+            id="contenedorPublicaciones"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 py-10 text-gray-400 flex flex-col md:flex-row justify-between gap-4">
+            <p class="font-bold text-white">NEXUS</p>
+            <p>Exploramos el presente para construir el futuro.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
